@@ -48,3 +48,11 @@ custom/myCustomizations/RecommendedShows.aspx.js:
     });
 
 *Note* that for the above method to work, `custom/myCustomizations/RecommendedShows.aspx.js` has to exist as well, even if it's only an empty file
+
+You can also hotlink a specific version of a file directly from this repository, via <http://rawgit.com>, for example:
+
+https://rawgit.com/DimaShlonsky/esro-contrib/e34aafd5a804ec161cc6afda83ef974a8eb0b5fc/src/js/ItemExtraDataDlg-AutoClear.js
+
+When testing you can also link to the latest version, but **BE WARNED!** This method must not be used in production, as rawgit does not allow it and it will block and blacklist the referring site if it causes exessive traffic.
+
+https://rawgit.com/DimaShlonsky/esro-contrib/master/src/js/ItemExtraDataDlg-AutoClear.js
